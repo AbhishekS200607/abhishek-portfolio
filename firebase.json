@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "admin/**",
+      "server.js",
+      "package.json",
+      "package-lock.json"
+    ]
+  }
+}

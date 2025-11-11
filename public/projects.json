@@ -1,0 +1,135 @@
+[
+    {
+        "id": 2,
+        "title": "Restaurant System",
+        "description": "Management solution",
+        "icon": "RS",
+        "image": "/images/RESTOCONNECT.png",
+        "overview": "A complete restaurant management system with three distinct interfaces: Admin panel for management, User interface for ordering, and Chef dashboard for kitchen operations.",
+        "technologies": [
+            "Java & Spring Boot",
+            "MySQL Database",
+            "JavaScript & AJAX",
+            "Bootstrap CSS",
+            "RESTful APIs"
+        ],
+        "features": [
+            "Multi-role Authentication",
+            "Menu Management",
+            "Order Processing",
+            "Kitchen Dashboard",
+            "Sales Analytics"
+        ],
+        "demoUrl": "",
+        "githubUrl": "https://github.com/abhishek/restaurant-system"
+    },
+    {
+        "id": 1762190220535,
+        "title": "ZENTRA",
+        "description": "Tech Recommender",
+        "icon": "ZA",
+        "image": "/images/1762190220525-Screenshot 2025-11-02 200856.png",
+        "overview": "Here is an overview of the ZENTRA project based on the provided files.\n\nZENTRA is a static web application designed to simplify the process of finding new technology. It addresses the problem of \"Spec-alysis\" (analysis paralysis) that consumers face when overwhelmed by endless tech options.\n\nThe application's core function is to act as a budget-first recommendation engine. Users can navigate to dedicated pages for **Phones**, **Laptops**, or **Tablets**, enter their maximum budget, and the app will display a curated list of the \"Top 5\" products that fall at or below that price.\n\nKey features include:\n* **Dynamic Filtering:** The app uses client-side JavaScript to filter and sort product data stored in static `.js` files.\n* **Detailed Views:** Users can click on any product to see a dedicated page with more detailed specifications.\n* **Comparison Tool:** Users can select 2-4 products from the results list to view a side-by-side comparison table, which is generated on a separate page.\n\nThe project is built with HTML5, Tailwind CSS, and vanilla JavaScript. It also includes a CI/CD workflow to automatically deploy the site to GitHub Pages.",
+        "technologies": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Tailwind CSS",
+            "Font Awesome",
+            "VS Code",
+            "GitHub",
+            "GitHub Actions"
+        ],
+        "features": [
+            "Budget-First Filtering",
+            "Curated Top 5 Results",
+            "Multi-Category Search (Phones",
+            "Laptops",
+            "Tablets)",
+            "Detailed Product Specification Pages",
+            "Side-by-Side Product Comparison",
+            "Responsive Design",
+            "Dynamic Results Rendering"
+        ],
+        "demoUrl": "https://abhisheks200607.github.io/Zentraaa/",
+        "githubUrl": "https://github.com/abhisheks200607/zentra"
+    },
+    {
+        "id": 1762196729333,
+        "title": "zentrabillingsoftware",
+        "description": "Effortless Billing",
+        "icon": "ZS",
+        "image": "/images/1762196729319-Screenshot 2025-11-04 003506.png",
+        "overview": "**Zentra Billing** is a modern billing software designed to simplify and automate invoicing, payment tracking, and financial reporting for businesses. With an intuitive interface, Zentra Billing helps users generate invoices, manage client accounts, monitor payments, and access detailed financial insights. It is tailored for businesses seeking efficient operations and improved accuracy in their billing cycle, making everyday financial tasks effortless and organized.",
+        "technologies": [
+            "Maven",
+            "Java",
+            "Spring Boot",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "features": [
+            "Invoicing",
+            "Payment Tracking",
+            "Client Management",
+            "Financial Reporting",
+            "User Authentication",
+            "Responsive Interface",
+            "Easy Integration",
+            "Data Security  [1](http://localhost:4000/admin/admin.html)"
+        ],
+        "demoUrl": "https://github.com/AbhishekS200607/zentrabillingsoftware01/blob/main/README.md",
+        "githubUrl": "https://github.com/AbhishekS200607/zentrabillingsoftware01  "
+    },
+    {
+        "id": 1762197038095,
+        "title": "RELOST",
+        "description": "Lost & Found.",
+        "icon": "RT",
+        "image": "/images/1762197038084-Screenshot 2025-11-02 200144.png",
+        "overview": "Relost is a full-stack web app designed to help people manage and recover lost and found items. Built with a Spring Boot backend and a modern JavaScript frontend, it supports secure login, item posting and management, category navigation, anonymous chat (WhatsApp-style), file/image uploads, and a mobile-responsive UI. It enables users to easily search and filter items, communicate anonymously, and operate efficiently from both desktop and mobile devices. The tech stack includes Java 17+, Maven, Spring Security/Data JPA, MySQL, HTML, CSS, and ES6+ JavaScript.​",
+        "technologies": [
+            "Java 17+",
+            "Maven",
+            "Spring Boot",
+            "Spring Security",
+            "Spring Data JPA",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript (ES6+)",
+            "Bootstrap",
+            "REST API",
+            "JWT",
+            "GitHub Actions",
+            "Postman",
+            "JSON",
+            "Heroku"
+        ],
+        "features": [
+            "User authentication",
+            "secure login",
+            "lost item posting",
+            "found item posting",
+            "item management",
+            "item search",
+            "advanced filters",
+            "category navigation",
+            "anonymous chat",
+            "WhatsApp-style chat",
+            "file upload",
+            "image upload",
+            "admin panel",
+            "mobile responsive UI",
+            "email notifications",
+            "REST API integration",
+            "easy communication",
+            "desktop support",
+            "mobile support"
+        ],
+        "demoUrl": "https://github.com/AbhishekS200607/relost-lost-found/blob/main/README.md",
+        "githubUrl": "https://github.com/AbhishekS200607/relost-lost-found"
+    }
+]
